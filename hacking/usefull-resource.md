@@ -27,6 +27,7 @@ sumber dibawah ini sangat berguna untuk kebutuhan pasive reconnaissance, yang di
 * [https://pentest-tools.com/](https://pentest-tools.com/)
 * [https://domaineye.com/](https://domaineye.com/)
 * [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+* [Dark Radar](https://investigation.darkradar.com/investigate)
 
 ### Identify Company/Organization Detail
 
